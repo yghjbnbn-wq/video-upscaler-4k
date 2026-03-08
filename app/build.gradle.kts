@@ -102,7 +102,7 @@ dependencies {
     implementation("org.tensorflow:tensorflow-lite-support:0.4.4")
 
     // FFmpeg for video processing (maintained fork with FFmpeg 8.0)
-    implementation("com.arthenica:ffmpeg-kit-full-gpl:6.0-2")
+    implementation("com.antonkarpenko:ffmpeg-kit-full:2.1.0")
 
     // Media3 ExoPlayer for video playback
     implementation("androidx.media3:media3-exoplayer:1.5.1")
