@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
+    <!-- 4K text -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,42L35,55L39,55L39,48L43,55L47,55L42,46.5L46,42L42,42L39,46L39,42ZM50,42L50,58L54,58L54,55L56,55L56,58L60,58L60,51L54,51L54,46L60,46L60,42Z" />
+    <!-- Arrow up icon -->
+    <path
+        android:fillColor="#00B4D8"
+        android:pathData="M54,30L48,36L51.5,36L51.5,40L56.5,40L56.5,36L60,36Z" />
+    <!-- Sparkle -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M70,35L71,37L73,38L71,39L70,41L69,39L67,38L69,37Z" />
+</vector>
